@@ -1,12 +1,18 @@
+AnonymousURL -OPTIONS +https://api.boardsbeyond.mheducation.com/*
+AnonymousURL +https://api.boardsbeyond.mheducation.com/*
 AnonymousURL +https://api.boardsbeyond.com/*
-Title Boards &amp; Beyond (updated 20260803)
+Title Boards &amp; Beyond (updated 20261130)
 URL https://boardsbeyond.com/institute-login
 HJ https://boardsbeyond.com
 HJ boardsbeyond.com
 HJ https://www.boardsbeyond.com
 HJ www.boardsbeyond.com
+HJ https://boardsbeyond.mheducation.com
+HJ boardsbeyond.mheducation.com
+HJ https://www.boardsbeyond.mheducation.com
+HJ www.boardsbeyond.mheducation.com
+DJ boardsbeyond.mheducation.com
 DJ boardsbeyond.com
+Find https://boardsbeyond.mheducation.com/mg/auth
+Replace https://^Aboardsbeyond.mheducation.com/mg/auth
 AnonymousURL -*
-NeverProxy institution-api.boardsbeyond.com
-NeverProxy adminapi.boardsbeyond.com
-NeverProxy admin.api.boardsbeyond.aih.mh.com
