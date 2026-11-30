@@ -1,5 +1,11 @@
-Option DomainCookieOnly
-T SpringerMaterials
-U http://www.springermaterials.com
-Domain springer.com
-Option Cookie
+Title SpringerMaterials (updated 20261130)
+URL https://materials.springer.com
+HJ https://materials.springer.com
+HJ https://springermaterials.com
+HJ https://springer.com
+HJ http://materials.springer.com
+HJ http://springermaterials.com
+HJ materials.springer.com
+HJ springermaterials.com
+DJ springer.com
+NeverProxy storage.googleapis.com
