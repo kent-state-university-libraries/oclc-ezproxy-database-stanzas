@@ -1,6 +1,9 @@
-Title e-Marefa Database (updated 20261201)
+Title e-Marefa Database (Updated 20261202)
 URL https://search.emarefa.net
 HJ https://e-marefa.net
+HJ https://emarefa.net
 HJ e-marefa.net
+HJ emarefa.net
 HJ www.e-marefa.net
 DJ e-marefa.net
+DJ emarefa.net

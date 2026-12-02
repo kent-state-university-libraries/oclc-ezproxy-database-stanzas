@@ -1,9 +1,14 @@
-Title Telos (updated 20251022)
+AnonymousURL +https://us-vir4-storefront-api.ecwid.com/storefront/api/*
+Title Telos (updated 20261202)
 URL https://www.telospress.com/
 HJ https://journal.telospress.com
 HJ https://telospress.com
+HJ https://us-vir4-storefront-api.ecwid.com
 HJ https://www.telospress.com
 HJ journal.telospress.com
 HJ telospress.com
+HJ us-vir4-storefront-api.ecwid.com
 HJ www.telospress.com
+DJ ecwid.com
 DJ telospress.com
+AnonymousURL -*

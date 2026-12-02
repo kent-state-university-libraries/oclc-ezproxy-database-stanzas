@@ -1,26 +1,31 @@
-AnonymousURL +https://media.digitaltheatreplus.com/drm*
+AnonymousURL +https://media.digitaltheatreplus.com/*
+AnonymousURL +https://lic.drmtoday.com/*
 AnonymousURL +https://counter.digitaltheatreplus.com/*
 AnonymousURL +https://api.digitaltheatreplus.com/*
-Title Digital Theatre Plus (updated 20211214)
+Title Digital Theatre Plus (Updated 20261202)
 HTTPHeader -request -process Bearer
 HTTPHeader -request -process x-dt-auth-token
 URL https://edu.digitaltheatreplus.com
-Host https://media.digitaltheatreplus.com
-Host search.digitaltheatreplus.com
 Host analytics.digitaltheatreplus.com
-Host https://counter.digitaltheatreplus.com
 Host api.digitaltheatreplus.com
-Host images.ctfassets.net
 Host assets.ctfassets.net
-Host d10eeigq6mvk6z.cloudfront.net
-Host lic.drmtoday.com
 Host cdn.contentful.com
+Host d10eeigq6mvk6z.cloudfront.net
+Host https://counter.digitaltheatreplus.com
+Host https://media.digitaltheatreplus.com
+Host images.ctfassets.net
+Host lic.drmtoday.com
+Host search.digitaltheatreplus.com
 HJ analytics.digitaltheatreplus.com
 HJ api.digitaltheatreplus.com
 HJ counter.digitaltheatreplus.com
 HJ digitaltheatreplus.com
 HJ edu.digitaltheatreplus.com
+HJ https://api.digitaltheatreplus.com
+HJ https://counter.digitaltheatreplus.com
 HJ https://digitaltheatreplus.com
+HJ https://lic.drmtoday.com
+HJ https://media.digitaltheatreplus.com
 HJ https://www.digitaltheatreplus.com
 HJ media.digitaltheatreplus.com
 HJ www.digitaltheatreplus.com

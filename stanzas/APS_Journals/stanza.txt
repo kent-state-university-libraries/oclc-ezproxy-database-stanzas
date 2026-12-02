@@ -1,15 +1,16 @@
-Title APS Journals (updated 20240603)
+Title APS Journals (Updated 20261202)
 MimeFilter application/json .* javascript
 URL https://journals.aps.org
 HJ aps.org
+HJ archive.aps.org
+HJ focus.aps.org
 HJ https://aps.org
-HJ https://publish.aps.org
+HJ https://focus.aps.org
 HJ https://journals.aps.org
 HJ https://link.aps.org
 HJ https://physics.aps.org
+HJ https://publish.aps.org
 HJ https://www.aps.org
-HJ archive.aps.org
-HJ focus.aps.org
 HJ journals.aps.org
 HJ link.aps.org
 HJ physics.aps.org
