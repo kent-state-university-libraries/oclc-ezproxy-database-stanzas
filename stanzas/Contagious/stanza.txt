@@ -1,0 +1,22 @@
+Title Contagious (updated 20261203)
+HTTPHeader -request -process Rsc
+HTTPHeader -request -process Next-Router-State-Tree
+HTTPHeader -request -process Next-Router-Prefetch
+HTTPHeader -request -process Next-Router-Segment-Prefetch
+HTTPHeader -request -process Next-Url
+HTTPHeader -request -process Next-Action
+HTTPHeader -request -process Sec-Fetch-Site
+HTTPHeader -response -process Next-Router-State-Tree
+HTTPHeader -response -process Next-Router-Prefetch
+HTTPHeader -response -process Next-Action
+HTTPHeader -response -process Next-Url
+HTTPHeader -response -process Rsc
+HTTPHeader -response -process x-action-redirect
+HTTPHeader -response -process x-action-revalidated
+HTTPHeader -response -process Cache-Control
+URL https://www.contagious.com
+H contagious.com
+H www.contagious.com
+H https://contagious.com
+D contagious.com
+NeverProxy www.googletagmanager.com
