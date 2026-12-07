@@ -1,7 +1,21 @@
-Title Inlibra (updated 20251203)
+Title Inlibra (Updated 20261207)
 URL https://www.inlibra.com
+HJ beck-elibrary.de
+HJ elibrary.chbeck.de
+HJ elibrary.vahlen.de
+HJ elibrary.vdi-verlag.de
+HJ https://beck-elibrary.de
+HJ https://elibrary.chbeck.de
+HJ https://elibrary.vahlen.de
+HJ https://elibrary.vdi-verlag.de
 HJ https://inlibra.com
+HJ https://tectum-elibrary.de
+HJ https://www.beck-elibrary.de
 HJ https://www.inlibra.com
+HJ https://www.tectum-elibrary.de
 HJ inlibra.com
+HJ tectum-elibrary.de
+HJ www.beck-elibrary.de
 HJ www.inlibra.com
+HJ www.tectum-elibrary.de
 DJ inlibra.com
