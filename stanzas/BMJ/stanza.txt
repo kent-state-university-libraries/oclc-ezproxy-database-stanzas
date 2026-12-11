@@ -1,4 +1,7 @@
-Title BMJ (Updated 20261019)
+AnonymousURL +*.woff*
+AnonymousURL +*.woff2
+AnonymousURL +*.ttf*
+Title BMJ (Updated 20261211)
 ByteServe https://bjsm\.bmj\.com/.*
 ByteServe https://bmjopensem\.bmj\.com/.*
 ByteServe https://bmjpaedsopen\.bmj\.com/.*
@@ -93,6 +96,7 @@ HJ https://jmg.bmj.com
 HJ https://jnis.bmj.com
 HJ https://jnnp.bmj.com
 HJ https://journals.bmj.com
+HJ https://journals.enviousdigital.co.uk
 HJ https://jramc.bmj.com
 HJ https://learning.bmj.com
 HJ https://lupus.bmj.com
@@ -145,6 +149,7 @@ HJ jnnp.bmj.com
 HJ jnnp.bmjjournals.com
 HJ jnnp.com
 HJ journals.bmj.com
+HJ journals.enviousdigital.co.uk
 HJ jramc.bmj.com
 HJ learning.bmj.com
 HJ lupus.bmj.com
@@ -192,6 +197,12 @@ HJ www.jech.com
 HJ www.jmedethics.com
 HJ www.jmedgenet.com
 HJ www.jnnp.com
+DJ enviousdigital.co.uk
 Domain group.bmj.com
 DJ bmj.com
+Find url(//journals.enviousdigital.co.uk/
+Replace url(https://journals.enviousdigital.co.uk/
+Find url('//journals.enviousdigital.co.uk/
+Replace url('https://journals.enviousdigital.co.uk/
 Option Cookie
+AnonymousURL -*
