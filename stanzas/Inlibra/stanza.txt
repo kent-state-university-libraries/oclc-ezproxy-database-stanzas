@@ -1,4 +1,4 @@
-Title Inlibra (Updated 20261207)
+Title Inlibra (Updated 20261214)
 URL https://www.inlibra.com
 HJ beck-elibrary.de
 HJ elibrary.chbeck.de
@@ -9,13 +9,21 @@ HJ https://elibrary.chbeck.de
 HJ https://elibrary.vahlen.de
 HJ https://elibrary.vdi-verlag.de
 HJ https://inlibra.com
+HJ https://nomos-elibrary.de
+HJ https://nomos-zeitschriften.de
 HJ https://tectum-elibrary.de
 HJ https://www.beck-elibrary.de
 HJ https://www.inlibra.com
+HJ https://www.nomos-elibrary.de
+HJ https://www.nomos-zeitschriften.de
 HJ https://www.tectum-elibrary.de
 HJ inlibra.com
+HJ nomos-elibrary.de
+HJ nomos-zeitschriften.de
 HJ tectum-elibrary.de
 HJ www.beck-elibrary.de
 HJ www.inlibra.com
+HJ www.nomos-elibrary.de
+HJ www.nomos-zeitschriften.de
 HJ www.tectum-elibrary.de
 DJ inlibra.com
