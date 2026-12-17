@@ -1,7 +1,8 @@
-Title Retriever (updated 20260318)
-URL https://web.retriever-info.com/
+Title Retriever (Updated 20261217)
+URL https://proxyport.retriever-info.com/auth/session/ezproxy
 HJ app.retriever-info.com
 HJ https://app.retriever-info.com
+HJ https://proxyport.retriever-info.com
 HJ https://retriever-info.com
 HJ https://retriever.dk
 HJ https://retrievergroup.com
@@ -9,6 +10,7 @@ HJ https://web.retriever-info.com
 HJ https://www.retriever-info.com
 HJ https://www.retriever.dk
 HJ https://www.retrievergroup.com
+HJ proxyport.retriever-info.com
 HJ retriever-info.com
 HJ retriever.dk
 HJ retrievergroup.com

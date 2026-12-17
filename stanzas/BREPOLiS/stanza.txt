@@ -1,13 +1,13 @@
-Title BREPOLiS (updated 20241011)
-URL http://apps.brepolis.net/LTool/Entrance.aspx?w=1
+Title BREPOLiS (Updated 20261217)
+URL https://apps.brepolis.net/LTool/Entrance.aspx?w=1
 HJ about.brepolis.net
+HJ apps.brepolis.net
 HJ brepolis.net
 HJ brepols.net
 HJ clavis.brepols.net
 HJ clt.brepolis.net
 HJ cpps.brepolis.net
 HJ https://about.brepolis.net
-HJ https://apps.brepolis.net
 HJ https://brepolis.net
 HJ https://brepols.net
 HJ https://clavis.brepols.net
@@ -19,9 +19,9 @@ HJ www.brepolis.net
 HJ www.brepols.net
 DJ brepolis.net
 DJ brepols.net
-Find window.location.href = "//apps.brepolis.net/
-Replace window.location.href = "https://^Sapps.brepolis.net^/
-Find window.location.href = "//cpps.brepolis.net/
-Replace window.location.href = "https://^Scpps.brepolis.net^/
-Find window.location.href = "//clt.brepolis.net/
-Replace window.location.href = "https://^Sclt.brepolis.net^/
+Find "//apps.brepolis.net/
+Replace "https://^Sapps.brepolis.net^/
+Find "//clt.brepolis.net/
+Replace "https://^Sclt.brepolis.net^/
+Find "//cpps.brepolis.net/
+Replace "https://^Scpps.brepolis.net^/
