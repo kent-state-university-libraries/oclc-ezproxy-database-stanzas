@@ -1,15 +1,21 @@
 Option CookiePassThrough
 AnonymousURL -OPTIONS +https://*.quartexcollections.com*
 AnonymousURL +https://frontend-api.quartexcollections.com/*
-Title Adam Matthew Digital (updated 20261016)
+AnonymousURL +https://*.humap.site*
+Title Adam Matthew Digital (Updated 20261218)
 HTTPHeader -request -process quartex-additionalauth
 HTTPHeader -response -block Content-Security-Policy
+HTTPHeader -request -process X-Hasura-Tenant-Id
+HTTPHeader -request -process X-Hasura-User-Token
+HTTPHeader -request -process X-Hasura-User-Id
 URL http://www.login.amdigital.co.uk
 HJ broadcastingamerica.amdigital.co.uk
 HJ https://1980scultureandsociety.amdigital.co.uk
 HJ https://broadcastingamerica.amdigital.co.uk
+HJ https://frontend-api.quartexcollections.com
 HJ https://resources.amdigital.co.uk
 HJ https://royalshakespearecompanyarchives.amdigital.co.uk
+HJ https://search.amdigital.co.uk
 HJ https://theolympicmovement.amdigital.co.uk
 HJ https://www.18thcjournals.amdigital.co.uk
 HJ https://www.1980scultureandsociety.amdigital.co.uk
@@ -31,7 +37,6 @@ HJ https://www.amexplorer.amdigital.co.uk
 HJ https://www.amnestyinternationalhumanrights.amdigital.co.uk
 HJ https://www.amresearchmethods.amdigital.co.uk
 HJ https://www.amresearchskills.amdigital.co.uk
-HJ https://www.amscholar.amdigital.co.uk
 HJ https://www.amscholar.amdigital.co.uk
 HJ https://www.apartheidsouthafrica.amdigital.co.uk
 HJ https://www.archiveexplorer.amdigital.co.uk
@@ -115,7 +120,6 @@ HJ https://www.researchsource.amdigital.co.uk
 HJ https://www.rockandroll.amdigital.co.uk
 HJ https://www.romanticism.amdigital.co.uk
 HJ https://www.royalshakespearecompanyarchives.amdigital.co.uk
-HJ https://search.amdigital.co.uk
 HJ https://www.servicenewspapers.amdigital.co.uk
 HJ https://www.sexandsexuality.amdigital.co.uk
 HJ https://www.shakespeareinperformance.amdigital.co.uk
@@ -158,6 +162,7 @@ HJ www.slavery.amdigital.co.uk
 HJ www.theolympicmovement.amdigital.co.uk
 HJ www.travelwriting.amdigital.co.uk
 DJ amdigital.co.uk
+DJ humap.site
 DJ quartexcollections.com
 Find https:\/\/resources.amdigital.co.uk\/
 Replace https://^sresources.amdigital.co.uk^/
