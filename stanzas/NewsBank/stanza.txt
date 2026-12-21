@@ -1,8 +1,13 @@
-Title Newsbank/Readex Databases (updated 20261002)
+Option X-Forwarded-For
+Title Newsbank/Readex Databases (Updated 20261221)
 MimeFilter application/octet-stream .* javascript
-HTTPHeader -request -inject x-ezproxy-server EZPROXY
+HTTPHeader -request -inject x-ezproxy-server "EZPROXY"
 HTTPHeader -request -process traceparent
 HTTPHeader -request -process tracestate
+HTTPHeader -request -process Rsc
+HTTPHeader -request -process Next-Router-State-Tree
+HTTPHeader -request -process Next-Router-Prefetch
+HTTPHeader -request -process Next-Router-Segment-Prefetch
 HTTPHeader -response -process Next-Router-State-Tree
 HTTPHeader -response -process Next-Router-Prefetch
 HTTPHeader -request -process Next-Action
@@ -49,3 +54,4 @@ NeverProxy vttts-eas.readspeaker.com
 NeverProxy media-eas.readspeaker.com
 NeverProxy 189097220475.collect.observeinc.com
 NeverProxy telemetry.newsbank.com
+Option NoX-Forwarded-For
