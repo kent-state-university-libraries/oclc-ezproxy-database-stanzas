@@ -1,6 +1,20 @@
-HTTPMethod PUT
-HTTPMethod DELETE
-Title BoardVitals
-URL https://www.boardvitals.com
-H https://boardvitals.com
-D boardvitals.com
+Option CookiePassThrough 
+AnonymousURL +https://auth.boardvitals.com/* 
+AnonymousURL +https://ai-virtual-mentor-bv.boardvitals.com/* 
+AnonymousURL +https://ai-feedback-bv.boardvitals.com/* 
+AnonymousURL +https://consent-service-bv.boardvitals.com/* 
+AnonymousURL +https://item-editor.boardvitals.com/* 
+HTTPMethod PUT 
+HTTPMethod DELETE 
+HTTPMethod OPTIONS 
+Title BoardVitals (updated 20261222) 
+HTTPHeader -request -process X-XSRF-TOKEN 
+HTTPHeader -request -process X-Auth-Token 
+HTTPHeader -request -process conversation_context 
+URL https://www.boardvitals.com 
+HJ https://boardvitals.com 
+HJ https://auth.boardvitals.com 
+HJ auth.boardvitals.com 
+DJ boardvitals.com 
+AnonymousURL -* 
+Option Cookie
